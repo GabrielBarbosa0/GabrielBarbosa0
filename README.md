@@ -5,8 +5,8 @@
 
 <div align="center">
   <a href="https://github.com/GabrielBarbosa0">
-    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=GabrielBarbosa0&show_icons=true&theme=dark&v=1" />
-    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=GabrielBarbosa0&layout=compact&theme=dark&v=1" />
+    <img height="180em" src="./profile/stats.svg" />
+    <img height="180em" src="./profile/top-langs.svg" />
   </a>
 </div>
 <br>
@@ -26,7 +26,8 @@
   <img alt="Gabriel-MySQL" height="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg"> &nbsp;
   <img alt="Gabriel-Cpp" height="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-plain.svg"> &nbsp;
 <img alt="Gabriel-Csharp" height="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-plain.svg"> &nbsp;
-  <img alt="Gabriel-Threejs" height="40" src="https://skillicons.dev/icons?i=threejs">
+  <img alt="Gabriel-Threejs" height="40" src="https://skillicons.dev/icons?i=threejs"> &nbsp;
+  <img alt="Gabriel-Java" height="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg">
 </p>
 
 
